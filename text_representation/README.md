@@ -13,7 +13,7 @@ A Natural Language Processing (NLP) text representation and word embedding pipel
 ### 🖼 Visualizations
 
 #### 3D PCA & KMeans Clustering (FastText - IMDb Reviews)
-![FastText 3D PCA + KMeans](./images/FastText_3D_PCA+KMeans_3.png)
+![FastText 3D PCA + KMeans](./images/FastText_3D_PCA+KMeans.png)
 
 #### 2D KMeans Clustering Comparisons (K=2, K=4, K=5)
 ![KMeans K=2 2D PCA](./images/k_means =2_n_components=2.png)
@@ -58,7 +58,7 @@ Metin temsili : [-0.14506094 -0.34342238 -0.57433999 ... -0.33405849  0.5098533 
 ### 🖼 Görseller
 
 #### 3B PCA ve KMeans Kümeleme (FastText - IMDb Yorumları)
-![FastText 3D PCA + KMeans](./images/FastText_3D_PCA+KMeans_3.png)
+![FastText 3D PCA + KMeans](./images/FastText_3D_PCA+KMeans.png)
 
 #### 2B KMeans Kümeleme Karşılaştırmaları (K=2, K=4, K=5)
 ![KMeans K=2 2D PCA](./images/k_means =2_n_components=2.png)
