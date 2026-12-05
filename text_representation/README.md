@@ -16,17 +16,17 @@ A Natural Language Processing (NLP) text representation and word embedding pipel
 ![FastText 3D PCA + KMeans](./images/FastText_3D_PCA+KMeans_3.png)
 
 #### 2D KMeans Clustering Comparisons (K=2, K=4, K=5)
-![KMeans K=2 2D PCA](./images/k_means%20=2_n_components=2_3.png)
-![KMeans K=4 2D PCA](./images/k_means%20=4_n_components=2_3.png)
-![KMeans K=5 2D PCA](./images/k_means%20=5_n_components=2_3.png)
+![KMeans K=2 2D PCA](./images/k_means =2_n_components=2.png)
+![KMeans K=4 2D PCA](./images/k_means =4_n_components=2.png)
+![KMeans K=5 2D PCA](./images/k_means =5_n_components=2.png)
 
 #### Word2Vec & FastText 2D PCA Embeddings (Turkish Sentences)
-![Word2Vec 50d 2D PCA](./images/Word2Vec_vector_size=50__3.png)
-![FastText 50d 2D PCA](./images/FastText_vector_size=50__3.png)
-![Word2Vec 100d 2D PCA](./images/Word2Vec_vector_size=100__3.png)
-![FastText 100d 2D PCA](./images/FastText_vector_size=100__3.png)
-![Word2Vec 2d 2D PCA](./images/Word2Vec_vector_size=2__3.png)
-![FastText 2d 2D PCA](./images/FastText_vector_size=2__3.png)
+![Word2Vec 50d 2D PCA](./images/Word2Vec_vector_size=50_.png)
+![FastText 50d 2D PCA](./images/FastText_vector_size=50_.png)
+![Word2Vec 100d 2D PCA](./images/Word2Vec_vector_size=100_.png)
+![FastText 100d 2D PCA](./images/FastText_vector_size=100_.png)
+![Word2Vec 2d 2D PCA](./images/Word2Vec_vector_size=2_.png)
+![FastText 2d 2D PCA](./images/FastText_vector_size=2_.png)
 
 ### 💻 Sample Output Structure
 ```text
@@ -61,17 +61,17 @@ Metin temsili : [-0.14506094 -0.34342238 -0.57433999 ... -0.33405849  0.5098533 
 ![FastText 3D PCA + KMeans](./images/FastText_3D_PCA+KMeans_3.png)
 
 #### 2B KMeans Kümeleme Karşılaştırmaları (K=2, K=4, K=5)
-![KMeans K=2 2D PCA](./images/k_means%20=2_n_components=2_3.png)
-![KMeans K=4 2D PCA](./images/k_means%20=4_n_components=2_3.png)
-![KMeans K=5 2D PCA](./images/k_means%20=5_n_components=2_3.png)
+![KMeans K=2 2D PCA](./images/k_means =2_n_components=2.png)
+![KMeans K=4 2D PCA](./images/k_means =4_n_components=2.png)
+![KMeans K=5 2D PCA](./images/k_means =5_n_components=2.png)
 
 #### Word2Vec ve FastText 2B PCA Gömme Grafikleri (Türkçe Cümleler)
-![Word2Vec 50d 2D PCA](./images/Word2Vec_vector_size=50__3.png)
-![FastText 50d 2D PCA](./images/FastText_vector_size=50__3.png)
-![Word2Vec 100d 2D PCA](./images/Word2Vec_vector_size=100__3.png)
-![FastText 100d 2D PCA](./images/FastText_vector_size=100__3.png)
-![Word2Vec 2d 2D PCA](./images/Word2Vec_vector_size=2__3.png)
-![FastText 2d 2D PCA](./images/FastText_vector_size=2__3.png)
+![Word2Vec 50d 2D PCA](./images/Word2Vec_vector_size=50_.png)
+![FastText 50d 2D PCA](./images/FastText_vector_size=50_.png)
+![Word2Vec 100d 2D PCA](./images/Word2Vec_vector_size=100_.png)
+![FastText 100d 2D PCA](./images/FastText_vector_size=100_.png)
+![Word2Vec 2d 2D PCA](./images/Word2Vec_vector_size=2_.png)
+![FastText 2d 2D PCA](./images/FastText_vector_size=2_.png)
 
 ### 💻 Örnek Çıktı Yapısı
 ```text
